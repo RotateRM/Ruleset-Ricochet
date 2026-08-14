@@ -1,2 +1,4 @@
-# Ruleset-Ricochet
-this is a ruleset for osu!lazer
+Ricochet Mode
+Ricochet Mode is a touch-focused osu!lazer ruleset inspired by REFLEC BEAT. Notes fall from the top of the playfield, with some travelling directly downward and others bouncing from the walls before reaching a judgement line.
+Tap each note when it reaches its matching judgement line. Follow hold notes with your finger until their path ends, and use multiple fingers for simultaneous notes. Special notes use a separate judgement line, while highlighted timing variants provide a more forgiving hit window.
+The ruleset supports touch, adjustable note speed, portrait and landscape displays, beatmap conversion, autoplay and temporary star ratings.
